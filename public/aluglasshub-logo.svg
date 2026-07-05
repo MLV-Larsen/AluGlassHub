@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="280" viewBox="0 0 980 280" role="img" aria-labelledby="title desc">
+  <title id="title">AluGlassHub logo</title>
+  <desc id="desc">AluGlassHub supplier and quoting portal logo with aluminium frame and glass panel monogram.</desc>
+  <defs>
+    <linearGradient id="glassGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2dd4a8"/>
+      <stop offset="0.52" stop-color="#00bcd4"/>
+      <stop offset="1" stop-color="#5ed6c7"/>
+    </linearGradient>
+    <linearGradient id="paneGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.28"/>
+      <stop offset="0.55" stop-color="#00bcd4" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#2dd4a8" stop-opacity="0.22"/>
+    </linearGradient>
+    <filter id="softGlow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feColorMatrix in="blur" type="matrix" values="0 0 0 0 0.176 0 0 0 0 0.831 0 0 0 0 0.659 0 0 0 .34 0"/>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect x="24" y="24" width="232" height="232" rx="48" fill="#0b1120" stroke="url(#glassGrad)" stroke-width="4"/>
+  <rect x="62" y="62" width="156" height="156" rx="18" fill="url(#paneGrad)" stroke="rgba(255,255,255,0.42)" stroke-width="4"/>
+  <path d="M140 62v156M62 140h156" stroke="#d7fbf5" stroke-opacity="0.72" stroke-width="7" stroke-linecap="round"/>
+  <path d="M82 210 208 84" stroke="url(#glassGrad)" stroke-width="10" stroke-linecap="round" filter="url(#softGlow)"/>
+  <path d="M76 98h48M76 116h32M156 188h48M172 170h32" stroke="#ffffff" stroke-opacity="0.52" stroke-width="5" stroke-linecap="round"/>
+
+  <text x="294" y="128" fill="#ffffff" font-family="Poppins, Arial, Helvetica, sans-serif" font-size="72" font-weight="800">
+    AluGlass<tspan fill="#5ed6c7">Hub</tspan>
+  </text>
+  <text x="300" y="170" fill="#9fb3bd" font-family="Poppins, Arial, Helvetica, sans-serif" font-size="21" font-weight="700" letter-spacing="4">
+    SUPPLIER AND QUOTING PORTAL
+  </text>
+  <path d="M300 198h470" stroke="url(#glassGrad)" stroke-width="5" stroke-linecap="round"/>
+  <text x="300" y="228" fill="#cfd8dc" font-family="Poppins, Arial, Helvetica, sans-serif" font-size="18" font-weight="500">
+    Aluminium, glass and window calculation software
+  </text>
+</svg>
